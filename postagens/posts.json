@@ -16,5 +16,14 @@
     "capa": "./imagens/postagens/capa-glassmorphism.svg",
     "capaAlt": "Painéis de vidro translúcido com propriedades CSS de glassmorphism",
     "arquivo": "./postagens/implementando-glassmorphism.md"
+  },
+  {
+    "slug": "relato-do-desenvolvimento-do-jogo-homem-primitivo",
+    "titulo": "Relato do desenvolvimento do jogo Homem Primitivo",
+    "data": "12 de dezembro de 2026",
+    "resumo": "Neste artigo compartilho a experiência de criar um jogo pela primeira vez.",
+    "capa": "./imagens/postagens/Capa-RelatoHomemPrimitivo.png",
+    "capaAlt": "Captura de tela do aplicativo Godot com o jogo Homem Primitivo em execução, mostrando o personagem principal e o cenário do jogo",
+    "arquivo": "./postagens/relato-do-desenvolvimento-do-jogo-homem-primitivo.md"
   }
 ]

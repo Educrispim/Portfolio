@@ -225,6 +225,56 @@ function createCoverImage(src, alt) {
     return img;
 }
 
+const PT_MONTHS = {
+    janeiro: 0,
+    fevereiro: 1,
+    marco: 2,
+    abril: 3,
+    maio: 4,
+    junho: 5,
+    julho: 6,
+    agosto: 7,
+    setembro: 8,
+    outubro: 9,
+    novembro: 10,
+    dezembro: 11
+};
+
+function parsePostDate(dateStr) {
+    const raw = String(dateStr || "").trim();
+    if (!raw) return -Infinity;
+
+    // Formato "12 de dezembro de 2026"
+    const normalized = raw
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "");
+    const ptMatch = normalized.match(/^(\d{1,2})\s+de\s+([a-z]+)\s+de\s+(\d{4})$/);
+    if (ptMatch) {
+        const day = Number(ptMatch[1]);
+        const month = PT_MONTHS[ptMatch[2]];
+        const year = Number(ptMatch[3]);
+        if (month !== undefined) {
+            return Date.UTC(year, month, day);
+        }
+    }
+
+    // Formato "DD/MM/YYYY"
+    const brMatch = raw.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+    if (brMatch) {
+        return Date.UTC(Number(brMatch[3]), Number(brMatch[2]) - 1, Number(brMatch[1]));
+    }
+
+    // Formato "YYYY-MM-DD"
+    const isoMatch = raw.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    if (isoMatch) {
+        return Date.UTC(Number(isoMatch[1]), Number(isoMatch[2]) - 1, Number(isoMatch[3]));
+    }
+
+    const parsed = Date.parse(raw);
+    return Number.isNaN(parsed) ? -Infinity : parsed;
+}
+
 async function initPostsList() {
     const container = document.getElementById("posts-list");
     if (!container) return;
@@ -246,7 +296,12 @@ async function initPostsList() {
             return;
         }
 
-        for (const post of posts) {
+        const sortedPosts = posts
+            .map((post, index) => ({ post, index, time: parsePostDate(post.data) }))
+            .sort((a, b) => (b.time !== a.time ? b.time - a.time : b.index - a.index))
+            .map((entry) => entry.post);
+
+        for (const post of sortedPosts) {
             const postUrl = `post.html?slug=${encodeURIComponent(post.slug)}`;
             const card = document.createElement("article");
             card.className = "post-card vidro-container";
