@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Quadrado arredondado com folha Thymeleaf em recorte negativo -->
+  <path fill="#000000" fill-rule="evenodd" d="
+    M14 6 H50 A8 8 0 0 1 58 14 V50 A8 8 0 0 1 50 58 H14 A8 8 0 0 1 6 50 V14 A8 8 0 0 1 14 6 Z
+    M46.5 17.5
+    C32.5 17.8 21.8 24.4 18.8 36.2
+    C17.4 41.7 18.6 46.2 14.8 49.5
+    L17.4 52.1
+    C20.5 48.9 23.6 47.6 28.4 46.8
+    C40.1 44.8 47.2 33.4 46.5 17.5 Z
+  "/>
+  <path fill="#000000" d="M21.2 44.6 C27.2 38.2 33.4 31.8 40.6 25.2 C34.8 33.1 28.8 39.4 22.8 45.7 Z"/>
+</svg>
