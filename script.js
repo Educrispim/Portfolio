@@ -280,7 +280,7 @@ async function initPostsList() {
     if (!container) return;
 
     try {
-        const response = await fetch(PORTFOLIO_CONFIG.postsIndexUrl);
+        const response = await fetch(PORTFOLIO_CONFIG.postsIndexUrl, { cache: "no-cache" });
         if (!response.ok) {
             throw new Error(`HTTP ${response.status}`);
         }
@@ -374,7 +374,7 @@ async function initPostReader() {
     }
 
     try {
-        const indexResponse = await fetch(PORTFOLIO_CONFIG.postsIndexUrl);
+        const indexResponse = await fetch(PORTFOLIO_CONFIG.postsIndexUrl, { cache: "no-cache" });
         if (!indexResponse.ok) throw new Error(`HTTP ${indexResponse.status}`);
         const posts = await indexResponse.json();
         const post = Array.isArray(posts) ? posts.find((item) => item.slug === slug) : null;
@@ -384,7 +384,7 @@ async function initPostReader() {
             return;
         }
 
-        const mdResponse = await fetch(post.arquivo);
+        const mdResponse = await fetch(post.arquivo, { cache: "no-cache" });
         if (!mdResponse.ok) throw new Error(`HTTP ${mdResponse.status}`);
         const markdown = await mdResponse.text();
 
