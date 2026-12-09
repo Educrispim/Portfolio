@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Capa padrão Frutiger Aero">
+  <defs>
+    <linearGradient id="skyBg" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#149e28"/>
+      <stop offset="48%" stop-color="#57c785"/>
+      <stop offset="100%" stop-color="#eddd53"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="85%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.78"/>
+      <stop offset="45%" stop-color="#fff8a6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bubbleGrad" cx="32%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.82"/>
+      <stop offset="35%" stop-color="#d2ffdc" stop-opacity="0.45"/>
+      <stop offset="78%" stop-color="#1bcc26" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.65"/>
+    </radialGradient>
+    <linearGradient id="glassCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="glossBand" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#skyBg)"/>
+  <rect width="1200" height="630" fill="url(#sunGlow)"/>
+  <path d="M0 440 C 280 340, 560 540, 880 410 C 1020 355, 1120 365, 1200 390 L 1200 630 L 0 630 Z" fill="#ffffff" fill-opacity="0.16"/>
+  <path d="M0 500 C 320 420, 660 590, 1200 450 L 1200 630 L 0 630 Z" fill="#ffffff" fill-opacity="0.14"/>
+
+  <g>
+    <circle cx="205" cy="175" r="105" fill="url(#bubbleGrad)" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2.5"/>
+    <ellipse cx="172" cy="132" rx="45" ry="22" transform="rotate(-24 172 132)" fill="url(#glossBand)"/>
+    <circle cx="255" cy="228" r="13" fill="#ffffff" fill-opacity="0.55"/>
+  </g>
+  <g>
+    <circle cx="980" cy="435" r="140" fill="url(#bubbleGrad)" stroke="#ffffff" stroke-opacity="0.65" stroke-width="2.5"/>
+    <ellipse cx="935" cy="378" rx="60" ry="28" transform="rotate(-22 935 378)" fill="url(#glossBand)"/>
+    <circle cx="1045" cy="500" r="16" fill="#ffffff" fill-opacity="0.5"/>
+  </g>
+  <g>
+    <circle cx="1010" cy="145" r="52" fill="url(#bubbleGrad)" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+    <ellipse cx="992" cy="124" rx="22" ry="11" transform="rotate(-24 992 124)" fill="url(#glossBand)"/>
+  </g>
+
+  <rect x="290" y="165" width="620" height="300" rx="28" fill="url(#glassCard)" stroke="#ffffff" stroke-opacity="0.72" stroke-width="2.5"/>
+  <path d="M318 167 H882 A26 26 0 0 1 908 193 V245 C740 278, 460 278, 292 245 V193 A26 26 0 0 1 318 167 Z" fill="url(#glossBand)"/>
+  <circle cx="420" cy="315" r="56" fill="url(#bubbleGrad)" stroke="#ffffff" stroke-opacity="0.8" stroke-width="2"/>
+  <ellipse cx="403" cy="292" rx="24" ry="12" transform="rotate(-24 403 292)" fill="url(#glossBand)"/>
+  <rect x="515" y="274" width="305" height="26" rx="13" fill="#ffffff" fill-opacity="0.72"/>
+  <rect x="515" y="318" width="235" height="18" rx="9" fill="#ffffff" fill-opacity="0.48"/>
+  <rect x="515" y="352" width="170" height="18" rx="9" fill="#ffffff" fill-opacity="0.38"/>
+</svg>

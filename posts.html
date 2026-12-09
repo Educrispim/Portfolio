@@ -3,52 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Postagens - Portfolio</title>
+    <title>Postagens - Portfolio Eduardo Crispim</title>
+    <link rel="icon" type="image/svg+xml" href="./imagens/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <header class="vidro-container">
-        <nav>
-            <a href="index.html">Inicio</a>
+<body class="page-posts">
+    <div class="aero-bubbles-layer" aria-hidden="true">
+        <span class="aero-bubble aero-bubble--b1"></span>
+        <span class="aero-bubble aero-bubble--b2"></span>
+        <span class="aero-bubble aero-bubble--b3"></span>
+        <span class="aero-bubble aero-bubble--b4"></span>
+        <span class="aero-bubble aero-bubble--b5"></span>
+    </div>
+
+    <header class="vidro-container site-header">
+        <nav aria-label="Navegação principal">
+            <a href="index.html">Início</a>
             <a href="projetos.html">Projetos</a>
-            <a href="posts.html">Postagens</a>
+            <a href="posts.html" class="active" aria-current="page">Postagens</a>
             <a href="contato.html">Contato</a>
         </nav>
     </header>
 
-    <main>
-        <span class="bolhaGrande" style="top: 5%; left: 75%; animation-delay: 2s;"></span>
-        <span class="bolha" style="top: 45%; left: 5%; animation-delay: 0.5s;"></span>
-        <span class="bolhaGrande" style="top: 70%; left: 80%; animation-delay: 5s;"></span>
-
-        <section class="posts-titulo">
-            <h2 id="titulosSecao">Minhas Postagens (Tech & Aprendizado)</h2>
-        </section>
-        
-        <section class="posts-list">
-            <article class="post-card vidro-container">
-                <h3>Rumo ao novo mundo digital do Penguin</h3>
-                <span class="post-date">24 de Junho de 2026</span>
-                <p>Neste artigo compartilho experiências que venho tendo ao migrar para o ambiente Linux</p>
-                <a href="./postagens/postagemPenguin.html" class="btn-aero">Ler mais</a>
-            </article>
-            <article class="post-card vidro-container">
-                <h3>Implementando vidromorphism</h3>
-                <span class="post-date">20 de Junho de 2026</span>
-                <p>Aqui conto os desafios e propriedades necessárias para conseguir esse efeito acrílico e frutiger aero no portfolio...</p>
-                <a href="./postagens/postagemGlassmorphism.html" class="btn-aero">Ler mais</a>
-            </article>
+    <main class="page-main">
+        <section class="secao-cabecalho">
+            <h1 class="titulo-secao">Minhas Postagens</h1>
+            <p class="subtitulo-secao">Blog pessoal sobre tecnologia, Linux, design digital e aprendizados em desenvolvimento.</p>
         </section>
 
-        <footer class="vidro-container">
-            <p>© 2026 Eduardo Crispim.</p>
-            <div id="links">
-                <a href="https://github.com/Educrispim" target="_blank"><img src="./imagens/tecnologias/github.svg" alt="Perfil do GitHub"></a>
-                <a href="https://br.linkedin.com/in/eduardo-crispim-4a525a387" target="_blank"><img src="./imagens/tecnologias/linkedin-brands-solid-full.svg" alt="Perfil do Linkedin"></a>
-            </div>
-        </footer>        
-
+        <section class="posts-list" id="posts-list" aria-live="polite">
+            <article class="post-card vidro-container">
+                <p class="estado-carregamento">Carregando postagens...</p>
+            </article>
+        </section>
     </main>
-    <script src="script.js"></script>
+
+    <footer class="vidro-container site-footer">
+        <p>© 2026 Eduardo Crispim.</p>
+        <div id="links">
+            <a href="https://github.com/Educrispim" target="_blank" rel="noopener noreferrer" aria-label="Perfil do GitHub">
+                <img src="./imagens/tecnologias/github.svg" alt="Perfil do GitHub">
+            </a>
+            <a href="https://br.linkedin.com/in/eduardo-crispim-4a525a387" target="_blank" rel="noopener noreferrer" aria-label="Perfil do LinkedIn">
+                <img src="./imagens/tecnologias/linkedin-brands-solid-full.svg" alt="Perfil do LinkedIn">
+            </a>
+        </div>
+    </footer>
+
+    <button type="button" class="btn-topo" id="btn-topo" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+    <script src="script.js" defer></script>
 </body>
 </html>

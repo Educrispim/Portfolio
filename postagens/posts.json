@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "rumo-ao-novo-mundo-digital-do-penguin",
+    "titulo": "Rumo ao novo mundo digital do Penguin",
+    "data": "24 de Junho de 2026",
+    "resumo": "Neste artigo compartilho experiências que venho tendo ao migrar para o ambiente Linux com Arch Linux e Hyprland.",
+    "capa": "./imagens/postagens/capa-linux.svg",
+    "capaAlt": "Ilustração em vidro Frutiger Aero com terminal Arch Linux e Hyprland",
+    "arquivo": "./postagens/rumo-ao-novo-mundo-digital-do-penguin.md"
+  },
+  {
+    "slug": "implementando-glassmorphism",
+    "titulo": "Implementando Glassmorphism",
+    "data": "20 de Junho de 2026",
+    "resumo": "Aqui conto os desafios e propriedades necessárias para conseguir esse efeito acrílico e Frutiger Aero no portfólio.",
+    "capa": "./imagens/postagens/capa-glassmorphism.svg",
+    "capaAlt": "Painéis de vidro translúcido com propriedades CSS de glassmorphism",
+    "arquivo": "./postagens/implementando-glassmorphism.md"
+  }
+]

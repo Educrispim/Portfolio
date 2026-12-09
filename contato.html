@@ -3,54 +3,114 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contato - Portfolio</title>
+    <title>Contato - Portfolio Eduardo Crispim</title>
+    <link rel="icon" type="image/svg+xml" href="./imagens/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <header class="vidro-container">
-        <nav>
-            <a href="index.html">Inicio</a>
+<body class="page-contato">
+    <div class="aero-bubbles-layer" aria-hidden="true">
+        <span class="aero-bubble aero-bubble--b1"></span>
+        <span class="aero-bubble aero-bubble--b2"></span>
+        <span class="aero-bubble aero-bubble--b3"></span>
+        <span class="aero-bubble aero-bubble--b4"></span>
+        <span class="aero-bubble aero-bubble--b5"></span>
+    </div>
+
+    <header class="vidro-container site-header">
+        <nav aria-label="Navegação principal">
+            <a href="index.html">Início</a>
             <a href="projetos.html">Projetos</a>
             <a href="posts.html">Postagens</a>
-            <a href="contato.html" class="active">Contato</a>
+            <a href="contato.html" class="active" aria-current="page">Contato</a>
         </nav>
     </header>
 
-    <main>
-        <span class="bolha" style="top: 15%; left: 82%; animation-delay: 1.5s;"></span>
-        <span class="bolhaGrande" style="top: 55%; left: 8%; animation-delay: 3.5s;"></span>
-
-        <section class="posts-titulo">
-            <h2 id="titulosSecao">Entre em Contato</h2>
+    <main class="page-main">
+        <section class="secao-cabecalho">
+            <h1 class="titulo-secao">Entre em Contato</h1>
+            <p class="subtitulo-secao">Tem alguma ideia de projeto, oportunidade ou quer trocar uma ideia sobre código e Linux? Mande uma mensagem!</p>
         </section>
 
-        <section class="contato-container vidro-container">
-            <p style="color: #276304; font-size: 20px;">Tem alguma ideia de projeto, proposta ou apenas quer bater um papo sobre código? Me mande uma mensagem!</p>
-            
-            <form class="formulario">
-                <div>
-                    <label for="nome">Nome:</label>
-                    <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
-                </div>
-                <div>
-                    <label for="email">E-mail:</label>
-                    <input type="email" id="email" name="email" placeholder="seu@email.com" required>
-                </div>
-                <div>
-                    <label for="mensagem">Mensagem:</label>
-                    <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem aqui..." required></textarea>
-                </div>
-                <button type="submit" class="btn-aero">Enviar Mensagem</button>
-            </form>
-        </section>
+        <section class="contato-layout">
+            <div class="contato-container vidro-container">
+                <p class="contato-intro">Preencha o formulário abaixo e sua mensagem será enviada diretamente para o meu e-mail.</p>
 
-        <footer class="vidro-container">
-            <p>© 2026 Eduardo Crispim.</p>
-            <div id="links">
-                <a href="https://github.com/Educrispim" target="_blank"><img src="./imagens/tecnologias/github.svg" alt="Perfil do GitHub"></a>
-                <a href="https://br.linkedin.com/in/eduardo-crispim-4a525a387" target="_blank"><img src="./imagens/tecnologias/linkedin-brands-solid-full.svg" alt="Perfil do Linkedin"></a>
+                <form class="formulario" id="form-contato" novalidate>
+                    <input type="checkbox" name="botcheck" id="botcheck" class="honeypot-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+                    <div class="campo-grupo">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome" autocomplete="name" required>
+                        <span class="campo-erro" id="erro-nome" aria-live="polite"></span>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" placeholder="seu@email.com" autocomplete="email" required>
+                        <span class="campo-erro" id="erro-email" aria-live="polite"></span>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem aqui..." required></textarea>
+                        <span class="campo-erro" id="erro-mensagem" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+
+                    <button type="submit" class="btn-aero" id="btn-enviar">Enviar Mensagem</button>
+                </form>
             </div>
-        </footer>        
+
+            <aside class="contato-atalhos vidro-container" aria-label="Atalhos de contato direto">
+                <h2>Contato direto</h2>
+                <p>Se preferir, fale comigo diretamente pelos canais abaixo:</p>
+
+                <div class="atalhos-lista">
+                    <button type="button" class="atalho-card" id="btn-copiar-email">
+                        <span class="atalho-info">
+                            <span class="atalho-titulo">E-mail</span>
+                            <span class="atalho-detalhe" id="texto-email-contato">eduardocrispim.contato@gmail.com</span>
+                        </span>
+                        <span class="atalho-acao" id="acao-copiar-email">Copiar</span>
+                    </button>
+
+                    <a href="https://br.linkedin.com/in/eduardo-crispim-4a525a387" target="_blank" rel="noopener noreferrer" class="atalho-card">
+                        <span class="atalho-info">
+                            <span class="atalho-titulo">LinkedIn</span>
+                            <span class="atalho-detalhe">Eduardo Crispim</span>
+                        </span>
+                        <img src="./imagens/tecnologias/linkedin-brands-solid-full.svg" alt="Ícone do LinkedIn">
+                    </a>
+
+                    <a href="https://github.com/Educrispim" target="_blank" rel="noopener noreferrer" class="atalho-card">
+                        <span class="atalho-info">
+                            <span class="atalho-titulo">GitHub</span>
+                            <span class="atalho-detalhe">@Educrispim</span>
+                        </span>
+                        <img src="./imagens/tecnologias/github.svg" alt="Ícone do GitHub">
+                    </a>
+                </div>
+            </aside>
+        </section>
     </main>
+
+    <footer class="vidro-container site-footer">
+        <p>© 2026 Eduardo Crispim.</p>
+        <div id="links">
+            <a href="https://github.com/Educrispim" target="_blank" rel="noopener noreferrer" aria-label="Perfil do GitHub">
+                <img src="./imagens/tecnologias/github.svg" alt="Perfil do GitHub">
+            </a>
+            <a href="https://br.linkedin.com/in/eduardo-crispim-4a525a387" target="_blank" rel="noopener noreferrer" aria-label="Perfil do LinkedIn">
+                <img src="./imagens/tecnologias/linkedin-brands-solid-full.svg" alt="Perfil do LinkedIn">
+            </a>
+        </div>
+    </footer>
+
+    <button type="button" class="btn-topo" id="btn-topo" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+    <script src="script.js" defer></script>
 </body>
 </html>

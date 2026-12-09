@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Capa Glassmorphism e Frutiger Aero">
+  <defs>
+    <linearGradient id="bgGlass" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1bcc26"/>
+      <stop offset="50%" stop-color="#57c785"/>
+      <stop offset="100%" stop-color="#eddd53"/>
+    </linearGradient>
+    <radialGradient id="orbGlass" cx="32%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="38%" stop-color="#c9ffd6" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#17b834" stop-opacity="0.62"/>
+    </radialGradient>
+    <linearGradient id="panelA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="panelB" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#d7ffe0" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="topGloss" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgGlass)"/>
+  <circle cx="240" cy="480" r="165" fill="url(#orbGlass)" stroke="#ffffff" stroke-opacity="0.75" stroke-width="2.5"/>
+  <ellipse cx="185" cy="410" rx="68" ry="30" transform="rotate(-24 185 410)" fill="url(#topGloss)"/>
+
+  <circle cx="940" cy="155" r="125" fill="url(#orbGlass)" stroke="#ffffff" stroke-opacity="0.75" stroke-width="2.5"/>
+  <ellipse cx="898" cy="105" rx="52" ry="22" transform="rotate(-24 898 105)" fill="url(#topGloss)"/>
+
+  <rect x="210" y="135" width="470" height="310" rx="28" fill="url(#panelB)" stroke="#ffffff" stroke-opacity="0.72" stroke-width="2.5"/>
+  <path d="M238 137 H652 A26 26 0 0 1 678 163 V215 C540 245, 348 245, 212 215 V163 A26 26 0 0 1 238 137 Z" fill="url(#topGloss)"/>
+
+  <rect x="420" y="190" width="560" height="315" rx="30" fill="url(#panelA)" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3"/>
+  <path d="M450 192 H950 A28 28 0 0 1 978 220 V275 C790 310, 610 310, 422 275 V220 A28 28 0 0 1 450 192 Z" fill="url(#topGloss)"/>
+
+  <text x="464" y="295" fill="#143601" font-family="monospace" font-size="22" font-weight="bold">backdrop-filter: blur(15px);</text>
+  <text x="464" y="344" fill="#1f5103" font-family="monospace" font-size="18.5">border: 1px solid rgba(255,255,255,.5);</text>
+  <rect x="470" y="388" width="230" height="52" rx="26" fill="#ffffff" fill-opacity="0.7" stroke="#ffffff" stroke-width="2"/>
+  <text x="515" y="422" fill="#143601" font-family="sans-serif" font-size="22" font-weight="bold">Frutiger Aero</text>
+
+  <circle cx="910" cy="435" r="46" fill="url(#orbGlass)" stroke="#ffffff" stroke-opacity="0.85" stroke-width="2"/>
+  <ellipse cx="894" cy="416" rx="18" ry="9" transform="rotate(-24 894 416)" fill="url(#topGloss)"/>
+</svg>

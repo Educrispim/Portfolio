@@ -3,61 +3,80 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projetos - Portfolio</title>
+    <title>Projetos - Portfolio Eduardo Crispim</title>
+    <link rel="icon" type="image/svg+xml" href="./imagens/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <header class="vidro-container">
-        <nav>
-            <a href="index.html">Inicio</a>
-            <a href="projetos.html" class="active">Projetos</a>
+<body class="page-projetos">
+    <div class="aero-bubbles-layer" aria-hidden="true">
+        <span class="aero-bubble aero-bubble--b1"></span>
+        <span class="aero-bubble aero-bubble--b2"></span>
+        <span class="aero-bubble aero-bubble--b3"></span>
+        <span class="aero-bubble aero-bubble--b4"></span>
+        <span class="aero-bubble aero-bubble--b5"></span>
+    </div>
+
+    <header class="vidro-container site-header">
+        <nav aria-label="Navegação principal">
+            <a href="index.html">Início</a>
+            <a href="projetos.html" class="active" aria-current="page">Projetos</a>
             <a href="posts.html">Postagens</a>
             <a href="contato.html">Contato</a>
         </nav>
     </header>
 
-    <main>
-        <span class="bolha" style="top: 10%; left: 5%;"></span>
-        <span class="bolhaGrande" style="top: 25%; left: 85%; animation-delay: 1s;"></span>
-        <span class="bolha" style="top: 70%; left: 12%; animation-delay: 4s;"></span>
-
-        <section class="projetos-titulo">
-            <h2 id="titulosSecao">Meus Projetos</h2>
+    <main class="page-main">
+        <section class="secao-cabecalho">
+            <h1 class="titulo-secao">Meus Projetos</h1>
+            <p class="subtitulo-secao">Alguns dos trabalhos desenvolvidos durante a graduação e experimentos pessoais.</p>
         </section>
 
         <section class="projetos-grid">
-            <div class="projeto-card vidro-container">
-                <h3>Homem Primitivo</h3>
-                <img src="imagens/Projetos/projeto1.png" alt="Capa Do Projeto Homem Primitivo">
+            <article class="projeto-card vidro-container">
+                <h2>Homem Primitivo</h2>
+                <div class="projeto-thumb">
+                    <img src="imagens/Projetos/projeto1.png" alt="Capa do projeto Homem Primitivo">
+                </div>
                 <p>Projeto de Extensão.</p>
-                <a href="https://sites.google.com/u/1/d/1G_mu78_alPkfH73Gv2pVAWop37qaVe8w/preview" class="btn-aero" target="_blank">Ver Projeto</a>
+                <a href="https://gamestore.unifil.tech/games/homem-primitivo" class="btn-aero" target="_blank" rel="noopener noreferrer">Ver Projeto</a>
+            </article>
 
-            </div>
-            <div class="projeto-card vidro-container">
-                <h3>Museu de Armas</h3>
-                <img src="imagens/Projetos/projeto2.png" alt="Capa Do Projeto Museu de Armas">
+            <article class="projeto-card vidro-container">
+                <h2>Museu de Armas</h2>
+                <div class="projeto-thumb">
+                    <img src="imagens/Projetos/projeto2.png" alt="Capa do projeto Museu de Armas">
+                </div>
                 <p>Museu de Armas com Realidade Aumentada.</p>
-                <a href="https://github.com/ReverseYuji049/reverseyuji049.github.io" class="btn-aero" target="_blank">Ver Projeto</a>
+                <a href="https://github.com/ReverseYuji049/reverseyuji049.github.io" class="btn-aero" target="_blank" rel="noopener noreferrer">Ver Projeto</a>
+            </article>
 
-            </div>
-            <div class="projeto-card vidro-container">
-                <h3>MathUp</h3>
-                <img src="imagens/Projetos/Projeto3.png" alt="Capa Do Projeto MathUp">
-                <p>Jogo Educativo sobre matematica.</p>
-                <a href="https://github.com/ReverseYuji049/MathUp" class="btn-aero" target="_blank">Ver Projeto</a>
-            </div>
+            <article class="projeto-card vidro-container">
+                <h2>MathUp</h2>
+                <div class="projeto-thumb">
+                    <img src="imagens/Projetos/Projeto3.png" alt="Capa do projeto MathUp">
+                </div>
+                <p>Jogo educativo sobre matemática.</p>
+                <a href="https://github.com/ReverseYuji049/MathUp" class="btn-aero" target="_blank" rel="noopener noreferrer">Ver Projeto</a>
+            </article>
         </section>
-
-        <footer class="vidro-container">
-            <p>© 2026 Eduardo Crispim.</p>
-            <div id="links">
-                <a href="https://github.com/Educrispim" target="_blank"><img src="./imagens/tecnologias/github.svg" alt="Perfil do GitHub"></a>
-                <a href="https://br.linkedin.com/in/eduardo-crispim-4a525a387" target="_blank"><img src="./imagens/tecnologias/linkedin-brands-solid-full.svg" alt="Perfil do Linkedin"></a>
-            </div>
-        </footer>        
-
-
     </main>
-    <script src="script.js"></script>
+
+    <footer class="vidro-container site-footer">
+        <p>© 2026 Eduardo Crispim.</p>
+        <div id="links">
+            <a href="https://github.com/Educrispim" target="_blank" rel="noopener noreferrer" aria-label="Perfil do GitHub">
+                <img src="./imagens/tecnologias/github.svg" alt="Perfil do GitHub">
+            </a>
+            <a href="https://br.linkedin.com/in/eduardo-crispim-4a525a387" target="_blank" rel="noopener noreferrer" aria-label="Perfil do LinkedIn">
+                <img src="./imagens/tecnologias/linkedin-brands-solid-full.svg" alt="Perfil do LinkedIn">
+            </a>
+        </div>
+    </footer>
+
+    <button type="button" class="btn-topo" id="btn-topo" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+    <script src="script.js" defer></script>
 </body>
 </html>
